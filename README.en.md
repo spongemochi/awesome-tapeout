@@ -36,6 +36,7 @@ Legend: 🟢 tested on X Layer mainnet · 🔑 needs a circuit / developer key �
 ## Apps
 
 - [OpenYouTape](https://github.com/xiaozhanyangx/OpenYouTape) - Open-source decentralized film site: library and videos on TapeRelay, viewer page publishable to DeWEB, no sign-up or wallet to watch. [Live](https://1-2-416.tapekit.org/) · by [@xiaozhanyangx](https://x.com/xiaozhanyangx) 🟢 🔑
+- [Sillu](https://github.com/ramakrishnanhulk20/sillu) - Chip design course in 16 lessons, from one NAND gate to a working 4-bit computer: each lesson ends with a chip taped out on X Layer and graded by a contract, and the course site is also stored on DeWEB. [Live](https://sillu.dev/) · [DeWEB](https://19-2-417.tapekit.org/) · by [@silluchip](https://x.com/silluchip) 🟢
 
 ## Tools and gateways
 

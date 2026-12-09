@@ -36,6 +36,7 @@
 ## 应用
 
 - [OpenYouTape](https://github.com/xiaozhanyangx/OpenYouTape) - 开源去中心化影视网站：片库和视频存在 TapeRelay，观众页可发布到 DeWEB，打开即看，不用注册或连接钱包。[在线体验](https://1-2-416.tapekit.org/) · by [@xiaozhanyangx](https://x.com/xiaozhanyangx) 🟢 🔑
+- [Sillu](https://github.com/ramakrishnanhulk20/sillu) - 16 节课的芯片设计课程，从一个 NAND 门做到能运行的 4 位计算机：每课的芯片都在 X Layer 上流片并由合约评分，课程网站也存在 DeWEB 上。[在线体验](https://sillu.dev/) · [DeWEB](https://19-2-417.tapekit.org/) · by [@silluchip](https://x.com/silluchip) 🟢
 
 ## 工具与网关
 
